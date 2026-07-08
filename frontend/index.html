@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+<body>
+
+<div class="background-circle circle1"></div>
+<div class="background-circle circle2"></div>
+
+<div class="container">
+
+    <header>
+
+        <div class="logo">
+
+            <i class="fa-solid fa-calendar-check"></i>
+
+            <div>
+
+                <h1>Event Registration Management</h1>
+
+                <p>Manage Events & Participants Efficiently</p>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <section class="stats">
+
+        <div class="stat-card">
+
+            <i class="fa-solid fa-users"></i>
+
+            <h2 id="totalParticipants">0</h2>
+
+            <span>Total Participants</span>
+
+        </div>
+
+        <div class="stat-card">
+
+            <i class="fa-solid fa-calendar-days"></i>
+
+            <h2 id="totalEvents">0</h2>
+
+            <span>Total Events</span>
+
+        </div>
+
+        <div class="stat-card">
+
+            <i class="fa-solid fa-indian-rupee-sign"></i>
+
+            <h2 id="totalFees">₹0</h2>
+
+            <span>Registration Fees</span>
+
+        </div>
+
+    </section>
+
+
+    <section class="form-section">
+
+        <div class="form-card">
+
+            <h2>
+
+                <i class="fa-solid fa-user-plus"></i>
+
+                Register Participant
+
+            </h2>
+
+            <form id="participantForm">
+
+                <div class="input-grid">
+
+                    <div class="input-box">
+
+                        <label>Participant ID</label>
+
+                        <input type="number"
+                        id="participant_id"
+                        placeholder="Enter Participant ID"
+                        required>
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>Full Name</label>
+
+                        <input type="text"
+                        id="full_name"
+                        placeholder="Enter Full Name"
+                        required>
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>Email</label>
+
+                        <input type="email"
+                        id="email"
+                        placeholder="Enter Email"
+                        required>
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>Phone Number</label>
+
+                        <input type="text"
+                        id="phone"
+                        placeholder="Enter Phone Number"
+                        required>
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>College</label>
+
+                        <input type="text"
+                        id="college"
+                        placeholder="Enter College Name"
+                        required>
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>Event Name</label>
+
+                        <input type="text"
+                        id="event_name"
+                        placeholder="Enter Event Name"
+                        required>
+
+                    </div>
+
+                    <div class="input-box full">
+
+                        <label>Registration Fee</label>
+
+                        <input type="number"
+                        id="registration_fee"
+                        placeholder="Enter Registration Fee"
+                        required>
+
+                    </div>
+
+                </div>
+
+                <button id="button" type="submit">
+
+                    <i class="fa-solid fa-plus"></i>
+
+                    Register Participant
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <section class="table-section">
+
+        <div class="table-header">
+
+            <h2>
+
+                <i class="fa-solid fa-list-check"></i>
+
+                Participants List
+
+            </h2>
+
+            <input type="text"
+            id="search"
+            placeholder="🔍 Search Participant">
+
+        </div>
+
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>ID</th>
+
+                        <th>Full Name</th>
+
+                        <th>Email</th>
+
+                        <th>Phone</th>
+
+                        <th>College</th>
+
+                        <th>Event</th>
+
+                        <th>Fee</th>
+
+                        <th>Action</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="participantList">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
